@@ -71,10 +71,7 @@ public/
 └── screenshots/
     ├── desktop.png
     └── mobile.png
-
-
-
-
+```
 ## Live Demo
 
 https://wings-to-sleep.vercel.app
