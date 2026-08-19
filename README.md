@@ -77,4 +77,4 @@ public/
 
 ## Live Demo
 
-https://wings-to-sleep.vercel.app/
+https://wings-to-sleep.vercel.app
